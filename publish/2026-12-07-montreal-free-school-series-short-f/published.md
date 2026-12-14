@@ -1,7 +1,7 @@
 status: published
 published_at: 2026-12-07 09:20 (KST)
 youtube: https://youtube.com/shorts/-FxW8Uavn2U (public, 관련 동영상 = 본편 InA4I6aXNe0, AI 사용 예, 태그 10개, 고정 댓글 '몬트리올')
-instagram: skipped (인스타 자동화 경고 보류, 2026-12-06 원장님 승인)
+instagram: scheduled via Buffer 2026-12-15 15:00 KST (밀린 릴스 (b), Reel, AI-Generated on, cover 1s, 키워드 DM 줄과 6번째 해시태그 #캐나다유학 삭제, 해시태그 앞에 몬트리올 카페 소개 줄 추가). 게시 후 회차에서 릴스 URL로 고치고 blog/homepage 링크 추가 예정
 threads: https://www.threads.com/@aa.montreal/post/DgoHCSuCAJ5 , https://www.threads.com/@aa.montreal/post/DgoHDhAiF3Z (2파트, 주제 캐나다 자녀 무상 교육)
 blog: updated https://blog.naver.com/allthatcan/224496323421 (숏폼 시리즈 5편 줄 + 쇼츠 카드, '상담은 이렇게' 소제목 위)
 clip: https://clip.naver.com/contents?seedMediaId=2149D7503FB16D00D58D185158158FA1F14E (공개, 설명 148자, AI 활용, 블로그 224496323421 연결)
