@@ -11,4 +11,4 @@ hook: 썸네일 '영어 점수 / 없이 입학', 스레드 첫 줄 부모 질문
 keyword: 자녀무상
 sha256: b8b0a8daef6a43d844caee4d5462890b22f73d67db62ed7eb68682e071cfde60 (일치)
 failed: 없음
-reel links: blog added (2026-12-13); homepage pending (홈페이지 로그인 불가, 다음 회차에 추가)
+reel links: blog/homepage added (blog 2026-12-13; homepage 2026-12-15 ab-1698-361 '숏폼:' 줄 끝 '인스타 릴스', PC·모바일 각 1번 확인)
