@@ -1,7 +1,7 @@
 status: published
 published_at: 2026-12-10 15:11 (KST)
 youtube: https://youtube.com/shorts/oBP4lcLLxAw (public, 아동용 아님, 썸네일 thumbnail.jpg, 태그 10개, AI 사용 예, 관련 동영상 = 본편 https://youtu.be/ZcRaLtWIjFg)
-instagram: skipped (인스타 자동화 경고 보류, 2026-12-06 원장님 승인)
+instagram: scheduled via Buffer 2026-12-18 12:00 KST (밀린 릴스 (b), Reel, AI-Generated on, cover 1s, 캡션 그대로(해시태그 5개, 키워드 DM 줄 없음), sha256 일치). 게시 후 회차에서 릴스 URL로 고치고 blog/homepage 링크 추가 예정
 threads: https://www.threads.com/@aa.montreal/post/DgweSmqE0PR + https://www.threads.com/@aa.montreal/post/DgweTbVE9sv (2파트, 주제 캐나다조기유학, 1파트 썸네일 이미지, 쇼츠·본편 링크는 2파트)
 blog: updated https://blog.naver.com/allthatcan/224479150146 (EP4 글 끝, 숏폼 4. 쇼츠 카드 아래에 "▶ 숏폼 5." 줄 + 쇼츠 카드 추가, 새 글 없음, 릴스 링크 없음)
 clip: https://clip.naver.com/contents?seedMediaId=B791A832398C977FCB2820D7D30B15428276 (공개, 설명 181자, 교육>교육, AI 활용 켬, 커버 thumbnail.jpg, 블로그 224479150146 연결)
