@@ -11,4 +11,4 @@ hook: 첫 줄 부모 질문 '승마도 배울 수 있을까요?' + 숫자 '1년 
 keyword: 교육청
 series notice: 해당 문구 없음 (시리즈 마지막 편, 블로그·홈페이지에 연재 진행 안내 문구가 없어 변경 없음)
 failed: 없음
-reel links: blog added (2026-12-14, 6편 쇼츠 카드 아래); homepage pending (Aside 보관함 잠김으로 홈페이지 로그인 불가, ab-1829-22 '숏폼 20.' 줄에 릴스 링크 추가 예정)
+reel links: blog/homepage added (blog 2026-12-14, 6편 쇼츠 카드 아래; homepage 2026-12-15 ab-1829-22 '숏폼 20.' 줄 끝 '인스타그램 릴스로 보기', PC·모바일 각 1번 확인)
