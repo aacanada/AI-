@@ -10,4 +10,4 @@ hook card: 새로 렌더 (원본은 크림 바탕 카드형, 사진 배경 + 빨
 hook: 첫 줄 부모 질문 '부모 불어수업은 어떻게 하고...' + 숫자 '4주 920달러'
 keyword: 몬트리올
 series notice: 해당 없음 (시리즈 마지막 편 아님, 다음 편 short-f 2026-12-07)
-reel links: blog added (2026-12-14, 4편 쇼츠 카드 아래 '· 인스타 릴스로 보기' + 릴스 카드); homepage pending (Aside 보관함 잠김으로 홈페이지 로그인 불가, ab-1698-359 '숏폼 4.' 줄에 추가 예정)
+reel links: blog/homepage added (blog 2026-12-14, 4편 쇼츠 카드 아래 '· 인스타 릴스로 보기' + 릴스 카드; homepage 2026-12-15 ab-1698-359 '숏폼 4.' 줄 끝 '인스타 릴스', PC·모바일 각 1번 확인)
