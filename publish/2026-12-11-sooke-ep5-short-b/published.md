@@ -1,7 +1,7 @@
 status: published
 published_at: 2026-12-11 16:25 (KST)
 youtube: https://youtube.com/shorts/Ws0oB8PMJBc (public, 제목·설명 upload-text 그대로 + 키워드 한 줄, 맞춤 썸네일, 태그 10개, 아동용 아님, AI 사용 예, 관련 동영상 = 본편 UZ_uTu18mbI, 고정 댓글 '교육청')
-instagram: skipped (인스타 자동화 경고 보류, 2026-12-06 원장님 승인)
+instagram: scheduled via Buffer 2026-12-17 21:00 KST (밀린 릴스 (b), Reel, AI-Generated on, cover 1s, 6번째 해시태그 #캐나다유학 삭제, 키워드 DM 줄 없음, sha256 일치). 게시 후 회차에서 릴스 URL로 고치고 blog/homepage 링크 추가 예정
 threads: https://www.threads.com/@aa.montreal/post/DgzLm7Fozvp , https://www.threads.com/@aa.montreal/post/DgzLn4ooyPy (2파트, 주제 캐나다조기유학, 1파트 질문 첫 줄 + 열린 질문 + 썸네일, 2파트 기준일·쇼츠·본편 링크·키워드)
 blog: updated https://blog.naver.com/allthatcan/224481971725 (EP5 글 끝에 '▶ 숏폼 2. 아이 혼자 캐나다 보내면 궁금한 3가지' + 쇼츠 카드, 새 글 없음)
 clip: https://clip.naver.com/contents?seedMediaId=A814CDC2D661CE6DB03698EC54E9552F94E1 (공개, 설명 171자, 교육>교육, AI 활용 켬, 맞춤 커버, 블로그 EP5 글 연결)
