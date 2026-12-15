@@ -1,7 +1,7 @@
 status: published
 published_at: 2026-12-09 09:50 (KST)
 youtube: https://youtube.com/shorts/n_xUjHixAuE (public, 관련 동영상 = 본편 https://youtu.be/h6WWks7MXgU, 고정 댓글 '자녀무상')
-instagram: skipped (인스타 자동화 경고 보류, 2026-12-06 원장님 승인)
+instagram: scheduled via Buffer 2026-12-16 15:00 KST (밀린 릴스 (b), Reel, AI-Generated on, cover 1s, 키워드 DM 줄과 6번째 해시태그 #캐나다유학 삭제, 해시태그 앞에 몬트리올 카페 소개 줄 추가). 게시 후 회차에서 릴스 URL로 고치고 blog/homepage 링크 추가 예정
 threads: https://www.threads.com/@aa.montreal/post/DgtQeTHCA-u , https://www.threads.com/@aa.montreal/post/DgtQfYzCJTx (2 parts, public)
 blog: updated https://blog.naver.com/allthatcan/224503454232 (본편④ 글, 유튜브 카드 아래 '▶ 숏폼: 스쿨버스는 몇 km부터? (유튜브 쇼츠)' + 쇼츠 카드)
 clip: https://clip.naver.com/contents?seedMediaId=344F330B43F0E0A8BF9E18D00D22679809A4 (public, 설명 146자, 블로그 글 연결)
