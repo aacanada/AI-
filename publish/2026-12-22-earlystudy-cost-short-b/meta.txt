@@ -1,0 +1,15 @@
+type: shorts
+title: 캐나다 조기유학 코퀴틀람 1년 비용, 학비에 의료보험 포함? 프로그램비+지원비 18,800달러 (2026-27) #shorts
+channels: youtube, instagram, threads, blog, clip, homepage
+visibility: public
+publish_order: 1
+publish_after: 2026-12-22
+linked_to: https://youtu.be/kSPQhbzlJcI
+files: video.mp4 (1080x1920 30fps, 0:49.1, 2.9 MB), video.mp4.sha256, thumbnail.jpg (1080x1920, 영상 0.5초 화면 = 후킹 카드 '코퀴틀람 조기유학' 빨간 테마 박스 + '1년 학비에' / '보험 포함?'(노랑) + '2026-27 · 프로그램비+지원비 18,800달러'), upload-text.txt
+thumbnail: thumbnail.jpg를 유튜브 썸네일과 인스타 릴스 커버로 그대로 사용(영상 첫 1.5초 후킹 카드와 같은 이미지)
+voice: 본편 내레이션 그대로(문장 단위). 0-1.5초 후킹 카드(말 없음, 배경음악·전환음) → S4 1:36.83-2:18.63('코퀴틀람은 밴쿠버 동쪽의 트라이시티 지역을 맡는 교육청이에요'~'9월 시작 신규 지원 마감은 5월 15일이에요') → S10 CTA 5:48.67-5:54.47('학비 한 줄보다 1년 총액으로 비교하세요. 상담은 AA Canada로 주세요')
+loudness: -16.2 LUFS, peak -3.1 dBFS, LRA 2.7
+quality(영상제작품질 2026-11-18·11-28·12-02 기준): 모션그래픽: HyperFrames 장면 2/2(본편 s4 코퀴틀람 금액 카드·'의료보험 포함' 칩·합계 18,800 카운트·홈스테이 별도 카드·5월 15일 달력, s10 상담 CTA 카드) 세로 배치 + 모션 자막 15줄(숫자·핵심어 노랑 팝), 정지 슬라이드 0 / 배경음악: bright_ukulele_shorts_01.mp3(최근 숏폼 steelpan·frosty_vibraphone·clean_citypop·sunny_harpsichord와 다른 곡) 볼륨 0.14 sidechaincompress 덕킹 예(threshold 0.03, ratio 6), 1.5초 페이드 인·2.5초 페이드 아웃 / 효과음 4개(transition_ding 후킹→본편 1.5초, tick 18,500 11.0초, ding 합계 18,800 27.8초, transition_ding CTA 43.4초) / 소리 -16.2 LUFS, 피크 -3.1 dBFS, 본편 원음 내레이션, 귀 확인 못 함 / 얼굴: 없음 / 후킹 카드: 템플릿 사용(brand/shorts-hook-card.html, 배경 = 새 생성 사진 BC 교외 학교·벤치 위 배낭과 국기·사람 없음(12-18 bg_school.png와 다름), 빨간 테마 박스 '코퀴틀람 조기유학' 112px(128px는 1057px로 넘쳐 축소), 흰 '1년 학비에' + 노랑 '보험 포함?' 205px, 가로 넘침 없음 960/960) / 글자 크기 OK(0.5초 프레임 글자 높이 흰 160px = 8.3%, 노랑 161px = 8.4%) / 상단 맥락 칩: '캐나다 조기유학 · 코퀴틀람 1년 비용 2026-27' / 첫 1초 주제 글자: 예 / 직관·후킹: 예
+source: 롱폼 '캐나다 조기유학 1년 비용, 교육청마다 얼마나 다를까? 버나비·코퀴틀람·센트럴 오카나간·오타와 2026-27' (kSPQhbzlJcI, 2026-12-16 공개), 화면은 본편 s4·s10 장면. 원본 sessions/2026-12-15_sLzDGVNtflT84m9k/artifacts/earlystudy_1208_제작/ (build/parts, build/nar_only.m4a), 숏폼 작업 sessions/2026-12-20_uaS3UtWYnMkLsbfD/artifacts/shorts_1222/ (make.mjs, hook.html)
+keyword: 조기유학
+notes: 품질 점검 - 모션그래픽 장면 수 2/2 / 배경음악 bright_ukulele_shorts_01.mp3, 덕킹 예 / 효과음 4개 / LUFS -16.2 / 후킹 카드: 템플릿 사용 / 글자 크기 OK(205px, 0.5초 프레임 글자 높이 흰 160px 8.3%·노랑 161px 8.4%) / 첫 1초 주제 글자: 예 / 직관(주제 '코퀴틀람 조기유학' 테마 박스 + '1년 학비에')·후킹(무엇 = '보험 포함?' 질문, 영상이 '의료보험이 프로그램비 안에 들어 있다', 지원비까지 18,800달러로 답함): 예 / 상단 맥락 칩: '캐나다 조기유학 · 코퀴틀람 1년 비용 2026-27'. 조기유학 1년 비용 본편(kSPQhbzlJcI)의 두 번째 숏폼(S4 코퀴틀람, 첫 숏폼 12-18 S5와 겹침 없음). 숫자는 본편 SCRIPT.md 사실 표 S4(코퀴틀람 2026-27 PDF, 12-15 재확인)만, 새 숫자·최상급 없음. 버나비 금액·오타와 홈스테이 15,343은 넣지 않음. '관리형' 표현 없음. 학교 계약·커미션 없음. 쇼츠 '관련 동영상' = 본편 kSPQhbzlJcI. 유튜브 AI 사용 '예'(본편과 같음). 쓰레드·인스타·클립 문구에 AI 제작 문구 넣지 않음. 키워드 댓글 '조기유학'(유튜브 설명+고정 댓글, 릴스 캡션 마지막 줄, 스레드 마지막 줄). 블로그는 새 글 금지: 본편 글 https://blog.naver.com/allthatcan/224517948825 수정, 기존 숏폼 링크 아래에 '▶ 숏폼: 코퀴틀람 조기유학 1년, 학비에 보험 포함?' 쇼츠 링크 한 줄 추가. 홈페이지는 새 글 금지: https://aacanada.co.kr/ab-1829-24 글 수정, 기존 숏폼 링크 아래에 '숏폼: 코퀴틀람 조기유학 1년, 학비에 보험 포함?' 텍스트 링크 한 줄 추가(얼굴 썸네일 금지, 기존 링크 유지, PC·모바일 확인). 인스타 릴스는 MARKETING-MASTER C절대로 Buffer 경로만(인스타 웹 직접 접속 금지). 몬트리올·런던 편이 아니라 카페 소개 없음. 같은 날(12-22) 다른 대기 항목 없음(작업 시점 publish 목록 확인).
